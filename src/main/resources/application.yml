@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: office-agents
+  ai:
+    openai:
+      # Groq 의 OpenAI 호환 엔드포인트. 이 한 줄 덕분에 OpenAI 스타터로 Groq 를 부름.
+      base-url: https://api.groq.com/openai/v1
+      # 키는 코드/설정에 직접 안 박고 환경변수로 주입 (아래 README 참고)
+      api-key: ${GROQ_API_KEY}
+      chat:
+        options:
+          # Groq 무료 티어 모델. 다른 모델로 바꾸고 싶으면 여기만 수정.
+          model: llama-3.3-70b-versatile
+          temperature: 0.7
+
+office:
+  output-dir: ${OUTPUT_DIR:./file_repository}
+
+server:
+  port: 8080

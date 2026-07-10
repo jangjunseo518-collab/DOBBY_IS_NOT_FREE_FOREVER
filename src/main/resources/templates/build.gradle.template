@@ -1,0 +1,27 @@
+plugins {
+    id 'org.springframework.boot' version '4.0.6'
+    id 'io.spring.dependency-management' version '1.1.7'
+    id 'java'
+}
+
+group = 'com.example'
+version = '0.0.1-SNAPSHOT'
+
+java {
+    sourceCompatibility = '17'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // 웹 (REST API, @RestController 등)
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+
+    // JPA (@Entity, JpaRepository 등)
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    // 개발용 인메모리 DB (바로 실행 가능하게)
+    runtimeOnly 'com.h2database:h2'
+}

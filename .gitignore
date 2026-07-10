@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# IntelliJ IDEA / JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Gradle
+.gradle/
+build/
+
+# Java / Spring Boot
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+!gradle/wrapper/gradle-wrapper.jar
+
+# Secrets / env
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+local.properties
+application-secret.yml
+application-local.yml
+secrets/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Project
+file_repository/
